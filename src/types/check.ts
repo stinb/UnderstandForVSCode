@@ -6,7 +6,8 @@
 export type CheckOption = {
 	id: string,
 	label: string,
-	// checkbox | checkboxes | radio | choice | text | integer | file | directory
+	// checkbox | checkboxes | radio | choice | text | multilineText | integer |
+	// file | directory
 	kind: string,
 	// The value this configuration uses, and the check's own default.
 	value: unknown,

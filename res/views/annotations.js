@@ -1140,7 +1140,8 @@ function cardRow(label, value)
 /**
  * One option of a check as a configuration has set it. A choice, radio or
  * checkbox group lists every choice and marks the one(s) in use; any other
- * kind shows its value. A value still at the check's default says so.
+ * kind shows its value, a multi-line text of several lines one line to a
+ * row. A value still at the check's default says so.
  * @param {{label: string, kind: string, value: unknown, default: unknown, choices: string[]}} option
  */
 function optionRow(option)
@@ -1164,6 +1165,8 @@ function optionRow(option)
 		value.textContent = option.value === true || option.value === 'true' ? t('On') : t('Off');
 	} else {
 		value.textContent = inUse.join(', ');
+		if (option.kind === 'multilineText' && value.textContent.includes('\n'))
+			value.className = 'lines';
 	}
 	if (JSON.stringify(option.value) === JSON.stringify(option.default)) {
 		const tag = document.createElement('span');
