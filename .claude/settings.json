@@ -1,0 +1,6 @@
+{
+  "extraKnownMarketplaces": {
+    "stinb": { "source": { "source": "github", "repo": "stinb/agent-standards" } }
+  },
+  "enabledPlugins": { "stinb-standards@stinb": true }
+}
