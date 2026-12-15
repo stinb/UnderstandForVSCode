@@ -1492,7 +1492,8 @@
 		"markdown-it": "^14.3.3",
 		"form-data": "^4.0.6",
 		"js-yaml": "^4.3.2",
-		"fast-uri": "^3.1.5"
+		"fast-uri": "^3.1.5",
+		"glob": "^14.0.6"
 	},
 	"devDependencies": {
 		"@types/markdown-it": "14.1.2",
