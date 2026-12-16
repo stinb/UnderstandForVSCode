@@ -1493,14 +1493,16 @@
 		"form-data": "^4.0.6",
 		"js-yaml": "^4.3.2",
 		"fast-uri": "^3.1.5",
-		"glob": "^14.0.6"
+		"@vscode/vsce": {
+			"minimatch": "^11.0.8"
+		}
 	},
 	"devDependencies": {
 		"@types/markdown-it": "14.1.2",
 		"@types/node": "20.11.10",
 		"@types/vscode": "1.85.0",
 		"@vscode/test-electron": "3.1.0",
-		"@vscode/vsce": "3.7.1",
+		"@vscode/vsce": "4.1.1",
 		"esbuild": "0.28.1",
 		"typescript": "5.3.3"
 	},
