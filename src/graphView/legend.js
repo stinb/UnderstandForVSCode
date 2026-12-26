@@ -119,6 +119,13 @@ function legendSwatch(entry)
 			svg.appendChild(head);
 		}
 	};
+	const diamond = () => {
+		const el = document.createElementNS(ns, 'polygon');
+		el.setAttribute('points', '18,1 34,9 18,17 2,9');
+		el.setAttribute('fill', fill); el.setAttribute('stroke', color);
+		dash(el, '');
+		svg.appendChild(el);
+	};
 	// A styler's entries all come as 'graphviz'; its edge styles draw as
 	// edges, with the arrow head and line style of their attributes
 	const shape = entry.shape === 'graphviz' && entry.kind === 'edge'
@@ -151,6 +158,7 @@ function legendSwatch(entry)
 		}
 		case 'none':
 			break;
+		case 'diamond': diamond(); break;
 		case 'ellipse': {
 			const el = document.createElementNS(ns, 'ellipse');
 			el.setAttribute('cx', '18'); el.setAttribute('cy', '9'); el.setAttribute('rx', '16'); el.setAttribute('ry', '7');
@@ -169,11 +177,7 @@ function legendSwatch(entry)
 				svg.appendChild(el);
 			}
 			else if (entry.shape === 'graphviz' && /diamond/.test(shape)) {
-				const el = document.createElementNS(ns, 'polygon');
-				el.setAttribute('points', '18,1 34,9 18,17 2,9');
-				el.setAttribute('fill', fill); el.setAttribute('stroke', color);
-				dash(el, '');
-				svg.appendChild(el);
+				diamond();
 			}
 			else {
 				const r = document.createElementNS(ns, 'rect');

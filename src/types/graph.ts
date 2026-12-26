@@ -5,7 +5,7 @@ import { Option, OptionIntegerRange } from './option';
 // understand/graphs/info carry it as `info`) ----
 
 export type LegendEntry = {
-	shape: 'rectangle' | 'roundedRect' | 'ellipse' | 'arrow' | 'dashArrow' | 'line' | 'dashLine' | 'none' | 'gradient' | 'graphviz' | 'dotArrow' | 'dotLine',
+	shape: 'rectangle' | 'roundedRect' | 'ellipse' | 'arrow' | 'dashArrow' | 'line' | 'dashLine' | 'none' | 'gradient' | 'graphviz' | 'dotArrow' | 'dotLine' | 'diamond',
 	label: string,
 	color: string,
 	fill: string,
